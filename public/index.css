@@ -1,0 +1,17 @@
+ body {
+     font-family: Arial, sans-serif;
+     margin: 20px;
+ }
+
+ h1 {
+     color: darkblue;
+ }
+
+ pre {
+     background:rgb(179, 174, 174);
+     padding: 10px;
+     border-radius: 5px;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+ }
+

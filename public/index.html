@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto TS y Node</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>Proyecto TypeScript con Node</h1>
+  
+  <h2>Modelo A</h2>
+  <pre id="resultadoA">Cargando...</pre>
+  
+  <h2>Modelo B</h2>
+  <pre id="resultadoB">Cargando...</pre>
+
+  <script>
+    // Trae datos desde la API
+    fetch("/api/testA")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("resultadoA").textContent = data.resultado;
+      });
+
+    /*fetch("/api/testB")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("resultadoB").textContent = data.resultado;
+      });*/
+  </script>
+</body>
+</html>
